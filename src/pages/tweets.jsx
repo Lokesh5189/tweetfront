@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom"; // Added for navigation after posting
 import Navbar from "./Navbar"; 
-
+(''''''''''''''')
 export default function AllTweets() {
   const navigate = useNavigate();
   const [tweets, setTweets] = useState([]);
